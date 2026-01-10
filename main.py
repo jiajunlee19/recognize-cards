@@ -34,7 +34,7 @@ class RecognizeCards:
             # result.save(filename="result.jpg")  # save to disk
         return
     
-    def export(self, trainedModel, format="saved_model"):
+    def export(self, trainedModel, format="onnx"):
         model = YOLO(trainedModel)
         model.to(self.device)
         model.export(format=format)
@@ -46,4 +46,4 @@ if __name__ == "__main__":
     # recognizeCards.train(data="datasets/data.yaml")
     # recognizeCards.validate(trainedModel="runs/detect/train/weights/best.pt")
     # recognizeCards.predict(trainedModel="runs/detect/train/weights/best.pt", images=["1.jpg"])
-    recognizeCards.export(trainedModel="runs/detect/train/weights/best.pt")
+    # recognizeCards.export(trainedModel="runs/detect/train/weights/best.pt")
