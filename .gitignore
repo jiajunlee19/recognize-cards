@@ -1,9 +1,10 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# images
+# images and models
 datasets
 *.jpg
 runs
+web-model
 
 # dev-db data
 dev-db/*_data/
