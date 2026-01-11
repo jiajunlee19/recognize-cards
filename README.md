@@ -7,8 +7,7 @@ Environment used: `python-3.10.9` with `CUDA 13.0`
 2. Run `pip install -r requirements.txt`
 
 ## Prepare Datasets
-Datasets can be found in [https://roboflow.com/](https://roboflow.com/])
-Datasets used is documented in [datasets/README.roboflow.txt](/datasets/README.roboflow.txt)
+Datasets can be found [here](https://app.roboflow.com/hiddenmagician/recognize-cards/2]).
 
 ## Train, Validate and Predict
 Main functions are defined in [main.py](/main.py).
